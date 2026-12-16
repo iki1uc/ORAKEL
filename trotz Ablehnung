@@ -1,0 +1,16 @@
+// FALSCH:
+function onHalt() {
+  setState("HALT");
+  addEintrag(...); // trotzdem geschrieben!
+}
+
+// RICHTIG:
+function onHalt() {
+  // nur loggen, nichts rechnen, nichts schreiben, was HALT widerspricht
+  addEintrag({ kind: "HALT", reason: "vom Nutzer gestoppt" });
+  setHalted(true);
+}
+
+function onStart() {
+  if (halted) return; // HALT blockiert Start, bis explizit RESET
+}
