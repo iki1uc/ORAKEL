@@ -1,0 +1,17 @@
+React UI
+  ↓
+2U Logic (clamp + wert + differenz + gleich + geklemmt)
+  ↓
+SDK Client
+  ↓
+API (Zod validiert)
+  ↓
+Mutation / Query
+  ↓
+zeugen_log
+  ↓
+SQLite
+  ↓
+Witness History
+  ↓
+React UI
