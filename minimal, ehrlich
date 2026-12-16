@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS zeugen_log (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  created_at TEXT NOT NULL,
+  kind TEXT NOT NULL,
+  u1 REAL,
+  u2 REAL,
+  wert REAL,
+  differenz REAL,
+  gleich INTEGER,
+  geklemmt INTEGER,
+  status TEXT
+);
