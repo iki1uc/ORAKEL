@@ -1,2 +1,0 @@
-const a = clampUnit(u1);
-const b = clampUnit(u2);
