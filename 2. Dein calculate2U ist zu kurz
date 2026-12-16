@@ -1,2 +1,0 @@
-wert = Math.min((u1 + u2) / 2, 40)
-differenz = Math.abs(u1 - u2)
