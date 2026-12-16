@@ -1,0 +1,13 @@
+// api/api.ts
+import { z } from "zod";
+
+export const EintragSchema = z.object({
+  kind: z.enum(["ZUG", "HALT", "TANKEN", "AUFWACHEN", "RESET"]),
+  u1: z.number().min(0).max(100).optional(),
+  u2: z.number().min(0).max(100).optional(),
+  wert: z.number().optional(),
+  differenz: z.number().optional(),
+  gleich: z.boolean().optional(),
+  geklemmt: z.boolean().optional(),
+  status: z.string().optional(),
+});
