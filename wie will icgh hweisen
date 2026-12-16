@@ -1,0 +1,8 @@
+calculate2U(80, 60)
+// wert: 40, differenz: 20, mittel: 70
+// burst: 30, burstStufe: 3, richtung: "u1>u2"
+// n1: {byte:204, hi:12, lo:12}
+// n2: {byte:153, hi:9,  lo:9}
+
+calculate2U(30, 10)
+// wert: 20, differenz: 20, burst: 0
