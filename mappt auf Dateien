@@ -1,0 +1,9 @@
+eye1 / eye2        -> components/Slider.tsx   (u1, u2 Eingabe)
+brain1 / brain2    -> logic/twoU.ts           (calculate2U)
+mana / zen / q / d / f -> NICHT in calculate2U, das ist SAM / BIOSEN, nicht 2U
+React UI           -> App.tsx
+SDK Client         -> api/api.ts
+API (Zod)          -> api/api.ts (Schema + validate)
+zeugen_log         -> db/zeugen_log.sql
+Witness History    -> components/WitnessLog.tsx
+Card               -> components/Card.tsx      (zeigt wert / differenz / status)
