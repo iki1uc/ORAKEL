@@ -1,5 +1,0 @@
-rohwert = (a + b) / 2
-wert = Math.min(rohwert, 40)
-differenz = Math.abs(a - b)
-gleich = differenz === 0
-geklemmt = rohwert > 40
