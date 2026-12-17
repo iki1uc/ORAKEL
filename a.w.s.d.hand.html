@@ -1,0 +1,9 @@
+flowchart TD
+    ASWD[a.s.w.d Hand Tasten] --> CALC[constBodyDannRechnen]
+    CALC --> API[api § Manifest]
+    API --> QUERY[listEintraege]
+    API --> MUTATION[addEintrag]
+    MUTATION --> DB[(zeugen_log Grab)]
+    QUERY --> DB
+    DB --> LOG[Zeuge Verlauf]
+    LOG --> ASWD
